@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Cube Clock - Time on All Faces</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="universe">
+        <!-- Floating 3D Shapes Background -->
+        <div class="floating-shapes">
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+        </div>
+
+        <!-- Stars Background -->
+        <div class="stars"></div>
+        <div class="twinkling"></div>
+
+        <!-- Main Cube Clock -->
+        <div class="cube-container">
+            <div class="cube" id="timeCube">
+                <!-- Front Face -->
+                <div class="cube-face front">
+                    <div class="face-content">
+                        <h2 class="face-label">FRONT</h2>
+                        <div class="cube-time" id="front-time">00:00:00</div>
+                        <div class="cube-date" id="front-date">Loading...</div>
+                        <div class="cube-period" id="front-period">AM</div>
+                    </div>
+                </div>
+
+                <!-- Back Face -->
+                <div class="cube-face back">
+                    <div class="face-content">
+                        <h2 class="face-label">BACK</h2>
+                        <div class="cube-time" id="back-time">00:00:00</div>
+                        <div class="cube-date" id="back-date">Loading...</div>
+                        <div class="cube-period" id="back-period">AM</div>
+                    </div>
+                </div>
+
+                <!-- Right Face -->
+                <div class="cube-face right">
+                    <div class="face-content">
+                        <h2 class="face-label">RIGHT</h2>
+                        <div class="cube-time" id="right-time">00:00:00</div>
+                        <div class="cube-date" id="right-date">Loading...</div>
+                        <div class="cube-period" id="right-period">AM</div>
+                    </div>
+                </div>
+
+                <!-- Left Face -->
+                <div class="cube-face left">
+                    <div class="face-content">
+                        <h2 class="face-label">LEFT</h2>
+                        <div class="cube-time" id="left-time">00:00:00</div>
+                        <div class="cube-date" id="left-date">Loading...</div>
+                        <div class="cube-period" id="left-period">AM</div>
+                    </div>
+                </div>
+
+                <!-- Top Face -->
+                <div class="cube-face top">
+                    <div class="face-content">
+                        <h2 class="face-label">TOP</h2>
+                        <div class="cube-time" id="top-time">00:00:00</div>
+                        <div class="cube-date" id="top-date">Loading...</div>
+                        <div class="cube-period" id="top-period">AM</div>
+                    </div>
+                </div>
+
+                <!-- Bottom Face -->
+                <div class="cube-face bottom">
+                    <div class="face-content">
+                        <h2 class="face-label">BOTTOM</h2>
+                        <div class="cube-time" id="bottom-time">00:00:00</div>
+                        <div class="cube-date" id="bottom-date">Loading...</div>
+                        <div class="cube-period" id="bottom-period">AM</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls-panel">
+            <div class="format-control">
+                <button class="format-btn active" onclick="setFormat('24')">24H</button>
+                <button class="format-btn" onclick="setFormat('12')">12H</button>
+            </div>
+            <div class="rotation-control">
+                <button class="rotate-btn" onclick="toggleRotation()">⏵ Rotate</button>
+                <button class="rotate-btn" onclick="stopRotation()">⏸ Stop</button>
+            </div>
+            <div class="timezone-info" id="global-timezone">Loading...</div>
+        </div>
+
+        <!-- Floating Particles -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

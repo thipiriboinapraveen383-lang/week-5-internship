@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App - 3D Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scene-3d">
+        <div class="floating-shapes">
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+            <div class="shape shape4"></div>
+        </div>
+        
+        <div class="container glass-effect">
+            <h1 class="glitch-text" data-text="📝 3D Notes">📝 3D Notes</h1>
+            
+            <div class="note-input-section card-3d">
+                <div class="input-group">
+                    <input type="text" id="noteTitle" placeholder="Note Title" maxlength="50" class="input-3d">
+                    <div class="input-glow"></div>
+                </div>
+                <div class="input-group">
+                    <textarea id="noteContent" placeholder="Write your note here..." class="input-3d"></textarea>
+                    <div class="input-glow"></div>
+                </div>
+                <div class="button-group-3d">
+                    <button onclick="addNote()" id="addBtn" class="btn-3d btn-primary">
+                        <span class="btn-text">Add Note</span>
+                        <span class="btn-icon">➕</span>
+                    </button>
+                    <button onclick="updateNote()" id="updateBtn" class="btn-3d btn-success" style="display: none;">
+                        <span class="btn-text">Update Note</span>
+                        <span class="btn-icon">✏️</span>
+                    </button>
+                    <button onclick="cancelEdit()" id="cancelBtn" class="btn-3d btn-danger" style="display: none;">
+                        <span class="btn-text">Cancel</span>
+                        <span class="btn-icon">✖️</span>
+                    </button>
+                    <button onclick="clearAllNotes()" class="btn-3d btn-warning">
+                        <span class="btn-text">Clear All</span>
+                        <span class="btn-icon">🗑️</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="stats-3d" id="noteStats">
+                <div class="stat-item">
+                    <span class="stat-label">Total Notes</span>
+                    <span class="stat-value" id="totalNotes">0</span>
+                </div>
+            </div>
+
+            <div class="notes-container-3d" id="notesContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
